@@ -168,6 +168,10 @@ addEventListener("keydown", (event) => {
         direction = "down"
     }
 })
+// function restartGame() {
+//     modal.style.display = ""
+// }
+
 
 
 
